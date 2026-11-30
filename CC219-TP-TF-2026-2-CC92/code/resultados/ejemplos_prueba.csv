@@ -1,7 +1,0 @@
-review_id,Clothing ID,Review Text,tarea,real,prediccion,acierto
-498,850,Cropped and wide- would look cuter on someone who is more petite. was too wide and cropped for me. very sheer.,recomendacion,0,0,True
-518,850,Color is not like photo and fit doesn't work if you're busty,recomendacion,0,1,False
-763,937,It was cute. i didn't keep it because it wasn't soft and hung a bit different than pictured. i thought it would be softer material. it was itchy,calificacion,3,3,True
-498,850,Cropped and wide- would look cuter on someone who is more petite. was too wide and cropped for me. very sheer.,calificacion,3,2,False
-4,847,This shirt is very flattering to all due to the adjustable front tie. it is the perfect length to wear with leggings and it is sleeveless so it pairs well with any cardigan. love this shirt!!!,departamento,Tops,Tops,True
-198,895,"For a now feel, that comfy and well made, this was a great choice!",departamento,Tops,Bottoms,False
