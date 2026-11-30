@@ -1,0 +1,18 @@
+{
+  "fuente": "https://www.kaggle.com/datasets/nicapotato/womens-ecommerce-clothing-reviews",
+  "sha256_original": "bd93cc515747ad1f87b8bc863c9e40da758509e6db6506a96d06976e61e36ee0",
+  "filas_originales": 23486,
+  "columnas_originales": 11,
+  "duplicados_exactos_excedentes": 1,
+  "textos_normalizados_excedentes": 8,
+  "grupos_textuales_en_conflicto": 2,
+  "filas_limpias": 22631,
+  "filas_con_departamento": 22618,
+  "versiones": {
+    "Python": "3.12.14",
+    "pandas": "2.2.3",
+    "NumPy": "2.3.5",
+    "scikit-learn": "1.8.0",
+    "Matplotlib": "3.10.8"
+  }
+}

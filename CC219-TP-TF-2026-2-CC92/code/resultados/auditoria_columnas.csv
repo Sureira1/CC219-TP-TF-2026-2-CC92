@@ -1,0 +1,12 @@
+variable,tipo,nulos,porcentaje_nulos
+Unnamed: 0,int64,0,0.0
+Clothing ID,int64,0,0.0
+Age,int64,0,0.0
+Title,object,3810,16.22243038405859
+Review Text,object,845,3.5978881035510515
+Rating,int64,0,0.0
+Recommended IND,int64,0,0.0
+Positive Feedback Count,int64,0,0.0
+Division Name,object,14,0.059609980413863575
+Department Name,object,14,0.059609980413863575
+Class Name,object,14,0.059609980413863575
